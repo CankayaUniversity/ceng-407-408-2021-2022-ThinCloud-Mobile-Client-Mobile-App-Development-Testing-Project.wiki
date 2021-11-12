@@ -128,7 +128,7 @@ ThinCloud, as the next cloud-connected and integrated system of the existing 'Th
 
 
 
-  REFERENCES
+  # REFERENCES
 
 1.	https://arxiv.org/pdf/2103.05875.pdf
 2.	http://jestec.taylors.edu.my/Vol%2016%20issue%201%20February%202021/16_1_6.pdf
