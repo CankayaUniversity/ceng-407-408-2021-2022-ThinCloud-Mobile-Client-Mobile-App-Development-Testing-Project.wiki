@@ -29,16 +29,18 @@ As a group, we take part in the design of the mobile part of this project. The m
 # 3.ANALYSIS
 ## 3.1 Use Case Diagram
 ![](https://www.hizliresim.com/de5xye6)
+
+
 ## 3.2 Use Cases
-https://www.hizliresim.com/edfishd
-https://www.hizliresim.com/rokwfje
-https://www.hizliresim.com/lbckavz
-https://www.hizliresim.com/qru02l7
-https://www.hizliresim.com/rffmac1
-https://www.hizliresim.com/nqcdk0e
-https://www.hizliresim.com/tcmyyu0 
-https://www.hizliresim.com/7xncy4a 
-https://www.hizliresim.com/aeyha3b
+![](https://www.hizliresim.com/edfishd)
+![](https://www.hizliresim.com/rokwfje)
+![](https://www.hizliresim.com/lbckavz)
+![](https://www.hizliresim.com/qru02l7)
+![](https://www.hizliresim.com/rffmac1)
+![](https://www.hizliresim.com/nqcdk0e)
+![](https://www.hizliresim.com/tcmyyu0 )
+![](https://www.hizliresim.com/7xncy4a )
+![](https://www.hizliresim.com/aeyha3b)
 
 
 
