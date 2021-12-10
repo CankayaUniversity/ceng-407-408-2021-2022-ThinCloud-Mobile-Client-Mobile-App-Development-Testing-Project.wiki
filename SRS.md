@@ -28,7 +28,7 @@ As a group, we take part in the design of the mobile part of this project. The m
 
 # 3.ANALYSIS
 ## 3.1 Use Case Diagram
-![](https://www.hizliresim.com/de5xye6)
+![](https://www.hizliresim.com/de5xye6][img]https://i.hizliresim.com/de5xye6.jpg[/img][/url])
 
 
 ## 3.2 Use Cases
