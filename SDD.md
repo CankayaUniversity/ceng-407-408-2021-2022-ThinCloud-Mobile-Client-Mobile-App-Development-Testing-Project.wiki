@@ -39,7 +39,8 @@ ThinCloud Cloud Computing Client Project is an internet-based system that provid
 
 ### 2.2.1. User Management 
  
-2.2.1.1 Landing Page
+
+                2.2.1.1 Landing Page
 
 FOTO
 
