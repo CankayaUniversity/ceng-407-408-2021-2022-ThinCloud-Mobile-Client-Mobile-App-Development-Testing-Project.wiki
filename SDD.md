@@ -22,3 +22,19 @@ There will also be an interface related to pricing and sessions options. Apart f
 
 ## 1.5 Motivation 
 
+
+
+
+# 2. ARCHITECTURE DESIGN
+
+## 2.1. Architecture Design Approach
+ThinCloud Cloud Computing Client Project is an internet-based system that provides computing resources for computers and other devices that can be used at any time and shared among users.The architecture of the project was designed with the aim of establishing and developing a system that brings users together with maximum capacity and performance.The functionality of the system is carried out by focusing on user interfaces and communication between client and server. The user interfaces are designed with simplicity, user experiences, effectiveness and intelligibility in mind. It is also important to understand user satisfaction for performance tracking. In the following sections, the designs are explained in detail.
+
+### 2.1.1 Class Diagram
+
+
+## 2.2 User Interface Design
+
+
+
+
