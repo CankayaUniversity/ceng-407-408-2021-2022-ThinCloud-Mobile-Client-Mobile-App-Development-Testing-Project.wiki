@@ -13,11 +13,18 @@ The scope of this document is to explain the requirements the UI design and soft
 Performance, clean coding, fast interaction and security factors lie behind the software requirements and the ThinCloud ecosystem to interact with the user in the most efficient way. Within these elements, software requirement analysis was defined and studies were carried out in this context.
 
 
-## 1.3	References
+## 1.3	Glossary
+Client: The client takes part on the client side in information transfers provided by the server or host. If it is explained with an example scenario, when the client  tries to log in to a website, it reaches the main web server and requests information from this server.
+Interface: Interface is the borderline software and/or hardware unit that allows two systems to interact with each other or a user with a system.
+SDD: A software design document is a representation of a software design that is to be used for recording design information, addressing various design concerns, and communicating that information to the design’s stakeholders. 
+Server: Servers actually; These are digital systems where software, programs are installed and run, allowing multiple users to share data. Servers, which are much stronger than a normal computer, are configured to manage multiple tasks simultaneously and faster.
+
+
+## 1.4	References
 
 Reference is made to “IEEE Std 830-1998: IEEE Recommended Practice for Software Requirements Specifications” for this document template.
 
-1.4	Overview of Document 
+## 1.5	Overview of Document 
 This document is the requirements specification document in the mobile application stage of the “ThinCloud Cloud Computing Client” project. The document has been prepared in order to indicate what will be done in the system, as a reflection of the requirements determination discussions of the system and the software. The general structure of the document is divided into sections and explained below.
 
 Part 1 – Introduction: The introduction of the system and the document is explained.
@@ -30,28 +37,28 @@ Part 3 – Requirements Specification: In this section, the features desired in 
 
 
 # 2.	OVERALL DESCRIPTION
-ThinCloud, as the next cloud-connected and integrated system of the existing 'Thin-Client' and 'Zero-Client' systems, is an advanced step and project in this technology. For this purpose, it is essential for our country to have quality and performance-oriented software, both as the only platform and project in this field, and especially as the only project on virtualization infrastructures (Hypervisors). ThinCloud Cloud Computing Client Project gathers computer systems (Desktop, Mobile, Laptop) that can exist in an organization in a single cloud-based center. It enables organizations to access the entire information architecture over the Remote Data Center with just a network client card (ThinCloud) without purchasing a computer and server system. It aims to manage all its operations through this system. This document details the Mobile Application Phase of the ThinCloud Cloud Computing Client Project. With this project, organizations will be able to minimize their IT expenditures and IT systems maintenance and management costs.
+
 
 ## 2.1	Product Perspective 
-ThinCloud centralizes the computer systems (Desktop, Mobile, Laptop) that may exist in an organization in a single cloud-based center, enabling organizations to access the entire information architecture via a remote data center with just a network client board (ThinCloud) without purchasing a computer and server system. and it aims to manage all its operations through this system. This will enable organizations to minimize their IT expenditure and IT systems maintenance and management costs.
-
-As a group, we take part in the design of the mobile part of this project. The mobile application will work on mobile Android and IOS devices. The mobile application will have many tabs such as Login, Register, Create An Account, Settings. It will also contain many functional features such as information about the computers that the person is connected to, adding a new computer, payment information. When users run the application, they can use the functionalities the device. All information will be kept on database which can be accessed by users with or without login.
-
-# 3.ANALYSIS
-## 3.1 Use Case Diagram
-![](https://www.hizliresim.com/de5xye6][img]https://i.hizliresim.com/de5xye6.jpg[/img][/url])
 
 
-## 3.2 Use Cases
-![](https://www.hizliresim.com/edfishd)
-![](https://www.hizliresim.com/rokwfje)
-![](https://www.hizliresim.com/lbckavz)
-![](https://www.hizliresim.com/qru02l7)
-![](https://www.hizliresim.com/rffmac1)
-![](https://www.hizliresim.com/nqcdk0e)
-![](https://www.hizliresim.com/tcmyyu0 )
-![](https://www.hizliresim.com/7xncy4a )
-![](https://www.hizliresim.com/aeyha3b)
+### 2.1.1 Developement Methodology
+It is planned to use the Waterfall software development model in the development process of this project. The Waterfall Model is the first Process Model introduced. It is also called the linear sequential lifecycle model. It is very simple to understand and use. In a waterfall model, each phase must be completed before the next phase can begin, and there is no overlap in phases. The waterfall model is the oldest software development lifecycle approach used for software development. The waterfall model shows the software development process in a linear sequential flow. This means that any stage in the development process will only begin when the previous stage is completed. In this waterfall model, the phases do not overlap. The main advantages of the Waterfall Model can be summarized as follows; Simple planning and control possibilities, a simple and understandable model, clear demarcation of stages. Considering these facts, the waterfall Model is the most suitable methodology for the project. Figure 1 shows the steps of the waterfall development model.
+
+
+## 2.2 User Characteristic
+### 2.2.1 Users
+● ThinCloud users must have internet access and have any mobile device to use the application.
+● ThinCloud users should be entry, intermediate, upper and professional level users who have mobile device usage skills and have received adequate training in this field, are familiar with mobile device usage and working principles, have sufficient level of mobile device settings and features.
+
+### 2.2.2 Admin
+● Admins must have internet access and have any mobile device to use the application.
+● The admin must know how use a ThinCloud Mobile Application.
+
+
+
+
+
 
 
 
