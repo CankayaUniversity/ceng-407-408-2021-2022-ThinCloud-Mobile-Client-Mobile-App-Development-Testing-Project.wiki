@@ -56,6 +56,16 @@ It is planned to use the Waterfall software development model in the development
 * The admin must know how use a ThinCloud Mobile Application.
 
 
+3.	Requirements Specification
+3.1	External Interface Requirements 
+3.1.1. User interfaces
+3.1.2. Hardware interfaces 
+3.1.3. Software 
+3.1.4. Communications interfaces 
+
+
+
+
 
 
 
