@@ -34,6 +34,8 @@ ThinCloud Cloud Computing Client Project is an internet-based system that provid
 
 ### 2.1.1 Class Diagram
 
+FOTO
+
 
 ## 2.2. Architecture Design of Application 
 
@@ -223,4 +225,6 @@ FOTO
 
 
 # 6. REFERENCES
+https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013
+https://link.springer.com/content/pdf/10.1007/s13347-014-0153-z.pdf
 
