@@ -57,9 +57,7 @@ Priority: High
 Assumptions: Member and all admins must be connected to the internet.
 
 
-***
-
-> 2.2.1.2 Main Login Page
+                2.2.1.2 Main Login Page
 
 FOTO 
 
@@ -76,10 +74,8 @@ Post Condition: None.
 Priority: Low
 Assumptions:  Member and all admins must be connected to the internet.
 
-***
 
-
-> 2.2.1.3 Register Page
+                 2.2.1.3 Register Page
  
 FOTO
 
@@ -100,9 +96,8 @@ Exception: Database connection failed.
 Post Condition: None
 Priority: Low
 
-***
 
-> 2.2.1.4  Login Page
+                2.2.1.4  Login Page
 
 FOTO
 
@@ -122,4 +117,110 @@ Priority: High
 Assumptions: Member and all admins must be connected to the internet.
 
 
+                2.2.1.5 My Computer Page
+
+FOTO
+
+Summary: Users select a computer with the features they need through the application and allow them to connect to the computer with the features they choose.(The user can change the properties of the selected computer system)
+Actor:  All users
+Trigger:  My computer,My payment,connect computer,Upgrade,Add New Computer,Digital Art,Motion&Video,Engineering,Other
+Precondition: 
+1. The user sees the features of the computer to be designed on the My Computer screen.
+2. Selects the computer to be designed according to the Performance and RAM Storage features.(The user can change the previously selected features from the Upgrade button)
+3. In the Connection section, it checks that the connection is successful.
+4. By pressing the Connect Computer button, it sends a request to connect to the computer.
+Exception: It may not click on Digital Art, Motion&Video, Engineering, Other buttons.
+Priority: High
+Assumptions: Member and all admins must be connected to the internet.
+
+
+
+
+                2.2.1.6 Add New Computer Page  
+
+FOTO
+
+Summary: 
+Actor: 
+Trigger:
+Precondition:
+Basic Sequence:
+Exception: 
+Post Condition: 
+Priority: 
+Assumptions: 
+
+
+
+
+                2.2.1.7 My Payments Page
+ 
+FOTO
+
+Summary: 
+Actor: 
+Trigger:
+Precondition:
+Basic Sequence:
+Exception: 
+Post Condition: 
+Priority: 
+Assumptions: 
+
+
+
+
+                2.2.1.7 Sidebar 
+
+FOTO
+
+Summary: It is the side menu where the settings, communication and exit buttons are located.
+Actor: Users & Admins
+Trigger: Settings, Communication and Exit Buttons
+Precondition: Users and admins must be logged in and click the sidebar button in the upper right corner.
+Basic Sequence:
+1. User and admin click the sidebar button to open the sidebar menu.
+2. Three buttons are encountered. These buttons are settings, communication and exit buttons.
+3. The user who wants to log in to the settings page or the admin settings button, the user who wants to enter the contact page or the admin contact button, the user who wants to log out should click the logout button.
+Exception: Sidebar menu button may not be clicked.
+Post Condition: None.
+Priority: High
+Assumptions: Member and all admins must be connected to the internet.
+
+
+
+                2.2.1.8 Settings Page
+
+FOTO
+
+Summary: This is the page that offers the opportunity to change the user name, e-mail, password, date of birth and registration information entered for social media accounts.
+Actor: Users&Admins
+Trigger: Gmail and Facebook buttons
+Precondition:Users and admins must be logged in and click the sidebar button in the upper right corner. After that, it should open the settings page by clicking the settings button.
+Basic Sequence:
+1. To edit the user name, the person's user name must be clicked.
+2. To edit e-mail, click on the e-mail section of the person.
+3. To edit the password, the person's password must be clicked on.
+4. To arrange a birthday, the person's birthday must be clicked on.
+5. Facebook or gmail buttons can be clicked for social media links.
+Exception: Sidebar menu button may not be clicked.
+Post Condition: None
+Priority: Medium
+Assumptions: None
+
+
 ***
+
+## 2.3 Activity Diagram
+
+FOTO
+
+***
+
+# 5. REQUIREMENTS MATRIX
+
+FOTO
+
+
+# 6. REFERENCES
+
