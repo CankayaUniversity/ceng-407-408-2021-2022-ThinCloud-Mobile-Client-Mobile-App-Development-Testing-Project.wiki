@@ -5,6 +5,13 @@ This document aims to shed light on the architectural design created and explain
 ## 1.2 Scope
 The scope of this document aims to shed light on the architectural design required for the Mobile Application Step of the ThinCloud System to work and to explain the expected/desired graphics of each interface.
 
+##1.3 Glossary
+* Client: The client takes part on the client side in information transfers provided by the server or host. If it is explained with an example scenario, when the client  tries to log in to a website, it reaches the main web server and requests information from this server.
+* Interface: Interface is the borderline software and/or hardware unit that allows two systems to interact with each other or a user with a system.
+* SDD: A software design document is a representation of a software design that is to be used for recording design information, addressing various design concerns, and communicating that information to the design’s stakeholders. 
+* Server: Servers actually; These are digital systems where software, programs are installed and run, allowing multiple users to share data. Servers, which are much stronger than a normal computer, are configured to manage multiple tasks simultaneously and faster.
+
+
 ## 1.4 Overview 
 ### 1.4.1 Overview of Document
 This document is organized to show the system design, architectural design, decomposition description, user interfaces and the requirements matrix in the given order and describe each of them explicitly. In addition, the components of the software and hardware environments, the relations of the components with the classes.and what requirements are needed for them to work together, architectural views,collaboration, state and activity diagrams of architectural requirements are included.This document describes the created interface for “Thincloud Computing Client Project Mobile Application Stage”.
@@ -12,3 +19,6 @@ This document is organized to show the system design, architectural design, deco
 This Project centralizes the computer systems (Desktop, Mobile, Laptop) that may exist in an organization in a single cloud-based center; It aims to enable organizations to access the entire information architecture via a remote data center with only a network client board (ThinCloud) without purchasing a computer and server system, and to manage all their operations over this system.
 For this project there are many needed interfaces which all belonging designs are included in this document. The system aims to provide the visitor with the option to register and provide basic information about the project about the login interface. The interface will change depending on whether the user is registered or not.
 There will also be an interface related to pricing and sessions options. Apart from these, there will also be an interface where we can see the hardware features of the computer we are currently using and increase or decrease these features.
+
+##1.5 Motivation 
+
