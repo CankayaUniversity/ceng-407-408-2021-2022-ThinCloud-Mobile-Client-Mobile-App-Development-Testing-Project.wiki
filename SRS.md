@@ -22,9 +22,9 @@ This document is the requirements specification document in the mobile applicati
 
 Part 1 – Introduction: The introduction of the system and the document is explained.
 
-Part 2 – Overview: General factors affecting the software product and its requirements are defined under the headings of product overview, product functions, user features, constraints, assumptions and dependencies.
+Part 2 – Overall Description: General factors affecting the software product and its requirements are defined under the headings of product overview, product functions, user features, constraints, assumptions and dependencies.
 
-Part 3 – Special Requirements: In this section, the features desired in the system to be developed are explained by dividing them into sections. Within the system are the capabilities of the system (requirements that are functional) and requirements that are not functional but must be met.
+Part 3 – Requirements Specification: In this section, the features desired in the system to be developed are explained by dividing them into sections. Within the system are the capabilities of the system (requirements that are functional) and requirements that are not functional but must be met.
 
 
 
