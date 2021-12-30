@@ -48,12 +48,12 @@ It is planned to use the Waterfall software development model in the development
 
 ## 2.2 User Characteristic
 ### 2.2.1 Users
-● ThinCloud users must have internet access and have any mobile device to use the application.
-● ThinCloud users should be entry, intermediate, upper and professional level users who have mobile device usage skills and have received adequate training in this field, are familiar with mobile device usage and working principles, have sufficient level of mobile device settings and features.
+* ThinCloud users must have internet access and have any mobile device to use the application.
+* ThinCloud users should be entry, intermediate, upper and professional level users who have mobile device usage skills and have received adequate training in this field, are familiar with mobile device usage and working principles, have sufficient level of mobile device settings and features.
 
 ### 2.2.2 Admin
-● Admins must have internet access and have any mobile device to use the application.
-● The admin must know how use a ThinCloud Mobile Application.
+* Admins must have internet access and have any mobile device to use the application.
+* The admin must know how use a ThinCloud Mobile Application.
 
 
 
