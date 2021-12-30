@@ -35,8 +35,90 @@ ThinCloud Cloud Computing Client Project is an internet-based system that provid
 ### 2.1.1 Class Diagram
 
 
-## 2.2 User Interface Design
+2.2. Architecture Design of Application 
+
+2.2.1. User Management 
+
+2.2.1.1 Landing Page
+
+FOTO
 
 
+Summary: This is the page that appears on the screen when the application is opened.
+Actor: All users
+Trigger: None
+Precondition: Opening the application
+Basic Sequence:The name of the application is displayed on the screen regardless of who opens the application.
+Exception: Internet connection may not be available.
+
+Post Condition: Member and all admins will be redirected to the Create Profile page if they are logging in for the first time.
+Priority: High
+Assumptions: Member and all admins must be connected to the internet.
 
 
+***
+
+2.2.1.2 Main Login Page
+
+FOTO 
+
+Summary: Users and admins can log in to the application.
+Actor: Users & admins
+Trigger: Login button, Create an account button and Loging Using Social Media Buttons
+Precondition: All users and admins must be logged into the application and have an internet connection.
+Basic Sequence:
+1. Member and all admins should open the application.
+2. Users and admins can login or register.
+
+Exception: Member and all admins can enter the wrong e-mail and password combination or wrong e-mail format.
+Post Condition: None.
+Priority: Low
+Assumptions:  Member and all admins must be connected to the internet.
+
+***
+
+
+2.2.1.3 Register Page
+ 
+FOTO
+
+Summary: User can login, register, update personal information and exit the system.
+Actor: User and Administrator
+Trigger: Record button
+Precondition: The user must run the application.
+Basic Sequence:
+1. If the user does not have an account, they must be registered.
+2. The user enters the user name and password into the system.
+3. User can change update button from user.
+Exception: The e-mail address may have already been taken or the password does not meet the standards.
+4. The administrator can delete a user account by selecting the delete button from the administrator menu.
+5. The administrator can approve a newly registered user account by selecting confirm from the administrator menu.
+6. The administrator can add a new administrator by selecting the add new administrator button from the administrator menu.
+7. The user can exit the system by selecting the exit button.
+Exception: Database connection failed.
+Post Condition: None
+Priority: Low
+
+***
+
+2.2.1.4  Login Page
+
+FOTO
+
+
+Summary: Members and admins can log in to the application.
+Actor: Users & admins
+Trigger: Login button
+Precondition: Member and all admins must register before trying to log in into the application.
+Basic Sequence:
+Member and all admins shall open the application.
+ If the member and all admins did not log in before, the opening page will be the Login page.
+Member and all admins shall log in to the application by entering their e-mail and password.
+After the login operation, the member and all admins will be directed to the Create a Profile page if they are logging in for the first time. Further logins will direct them to the Feed page.
+Exception: Member and all admins can enter the wrong e-mail and password combination or wrong e-mail format.
+Post Condition: Member and all admins will be redirected to the Create a Profile page if they are logging in for the first time. Further logins will direct them to the Feed page.
+Priority: High
+Assumptions: Member and all admins must be connected to the internet.
+
+
+***
