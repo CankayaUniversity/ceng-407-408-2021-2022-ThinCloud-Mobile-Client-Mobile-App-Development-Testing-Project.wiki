@@ -3,7 +3,7 @@
 
 
 
-### Project Webpage : https://thincloudmapp.mobirisesite.com
+* Project Webpage : https://thincloudmapp.mobirisesite.com
 
 ## Group Members
 * 201711035	Betül HAYKIR
