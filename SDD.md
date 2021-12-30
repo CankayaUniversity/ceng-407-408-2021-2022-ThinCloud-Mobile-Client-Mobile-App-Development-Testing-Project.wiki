@@ -5,7 +5,7 @@ This document aims to shed light on the architectural design created and explain
 ## 1.2 Scope
 The scope of this document aims to shed light on the architectural design required for the Mobile Application Step of the ThinCloud System to work and to explain the expected/desired graphics of each interface.
 
-##1.3 Glossary
+## 1.3 Glossary
 * Client: The client takes part on the client side in information transfers provided by the server or host. If it is explained with an example scenario, when the client  tries to log in to a website, it reaches the main web server and requests information from this server.
 * Interface: Interface is the borderline software and/or hardware unit that allows two systems to interact with each other or a user with a system.
 * SDD: A software design document is a representation of a software design that is to be used for recording design information, addressing various design concerns, and communicating that information to the design’s stakeholders. 
