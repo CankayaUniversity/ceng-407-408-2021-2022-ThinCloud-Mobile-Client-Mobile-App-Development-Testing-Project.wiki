@@ -14,10 +14,10 @@ Performance, clean coding, fast interaction and security factors lie behind the 
 
 
 ## 1.3	Glossary
-Client: The client takes part on the client side in information transfers provided by the server or host. If it is explained with an example scenario, when the client  tries to log in to a website, it reaches the main web server and requests information from this server.
-Interface: Interface is the borderline software and/or hardware unit that allows two systems to interact with each other or a user with a system.
-SDD: A software design document is a representation of a software design that is to be used for recording design information, addressing various design concerns, and communicating that information to the design’s stakeholders. 
-Server: Servers actually; These are digital systems where software, programs are installed and run, allowing multiple users to share data. Servers, which are much stronger than a normal computer, are configured to manage multiple tasks simultaneously and faster.
+* Client: The client takes part on the client side in information transfers provided by the server or host. If it is explained with an example scenario, when the client  tries to log in to a website, it reaches the main web server and requests information from this server.
+* Interface: Interface is the borderline software and/or hardware unit that allows two systems to interact with each other or a user with a system.
+* SDD: A software design document is a representation of a software design that is to be used for recording design information, addressing various design concerns, and communicating that information to the design’s stakeholders. 
+* Server: Servers actually; These are digital systems where software, programs are installed and run, allowing multiple users to share data. Servers, which are much stronger than a normal computer, are configured to manage multiple tasks simultaneously and faster.
 
 
 ## 1.4	References
