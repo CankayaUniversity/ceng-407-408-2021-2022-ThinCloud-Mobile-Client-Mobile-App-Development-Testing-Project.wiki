@@ -1,26 +1,39 @@
 # 1.INTRODUCTION
 Today, corporate organizations and small-medium-sized businesses actively use computer systems. Although these systems are sometimes only desktop,laptop computer systemsor phones and tablets, many organizations have started to install server systems in-house for hosting websites, configuring mail systems, common file sharing and common business tracking platforms. It is difficult and expensive for corporate organizations to set up, operate and maintain these information systems on their own, even now. Especially in Turkey, which is behind the world in system engineering, system installation and maintenance technicians, such systems are still expensive, even though they are perceived as a vital necessity. New businesses allocate high financial resources to implement these systems, which are mandatory for entering the world digital order and market, and they have difficulty in allocating these resources at the first entry into the business. It is possible that the difficulties and costs will increase with the development of technology and the increase in the need for technology.ThinCloud Cloud Computing Client consolidates all computer systems in an organization into a single cloud-based center. It enables organizations to access the entire information architecture over a remote data center with just a network client board (ThinCloud). Thus, it allows to manage all computing operations over the cloud system without purchasing a computer and server system. It removes hardware dependency, prevents cable clutter and completely .ThinCloud Cloud Computing Client with a size of 7-8 cm is introduced as the World's Smallest Cloud Computing Client. This project, which provides the opportunity to work over the internet, works with 'cloud' technology as in the telephone sector. With the transfer of the world's smallest cloud computing client to mobile, the ease of use will increase even more. Users will be able to access the entire information architecture with a simple mobile application via the cloud-based remote data center, and thus it will be possible to use them from devices such as phones and tablets.
+
+***
+
 # 2.MAIN FINDINGS
 
   ## 2.1 Traditional Computing Technologies
 
   Traditionally, organizations have implemented applications by installing software for the application on one or more physical servers. In this traditional model, servers are considered as a single, functional unit that encompasses the hardware, operating system, application, utilities, and storage for the application. When the capacity of the server is exceeded, additional hardware or storage must be added to the physical machine. It is possible to set up clusters of servers, all of which are configured exactly the same, to ensure greater fault tolerance. This helps protect the organization from the undesirable consequences of a server hardware failure.
 
+***
+
  ##  2.2 Virtual Computing Technologies (Hypervisor or  Virtual Machine Manager)
    In a virtual server model, a different type of operating system runs on the physical hardware.  This operating system is specialized and designed to run other operating systems as applications.By doing this, the traditional server environment can be encapsulated in an environment which provides a layer of isolation from the underlying hardware. 
 A hypervisor can run multiple operating system environments and their associated applications in individual virtual machines, each of which runs on a single physical machine. Each virtual machine is presented with an environmental context that makes it appear as if they were running natively as the only machine on the physical hardware. In most virtual server implementations, several virtual machines are assigned to a single physical server based on the assumption that none of the virtual machines will need the entire computing power of the physical server. It is the job of the hypervisor to simulate, emulate, or enable all of the functionality necessary for the virtual machine to operate normally and with all of its functionality.
+
+***
 
 ## 2.3 Cloud Computing Technologies
 
 It is used by large organizations such as companies, universities. Using this technology reduces the load on personal computers. The word cloud refers to the location where the files are provided. All operations and storages are provided by the cloud system. Hosting all our data on the internet in cloud storage on the virtual machine enables us to access this data with any device connected to the internet.
 
+***
+
 	2.3.1 Mobile Cloud Computing Technologies
 
  Mobile cloud computing uses cloud computing to deliver applications to mobile devices. These mobile apps can be deployed remotely using speed and flexibility and development tools. Mobile cloud applications can be built or revised quickly using cloud services. They can be delivered to many different devices with different operating systems, computing tasks, and data storage. Thus, users can access applications that could not otherwise be supported.
 
+***
+
 ## 2.4 Thick-Client 
 A thick client is a type of client device in client-server architecture that has most hardware resources on board to perform computation operations, run applications and perform other functions independently. Although a thick client can perform most operations, it still needs to be connected to the primary server to download programs and data, and to update the operating system.
 Thick clients are generally implemented in computing environments when the primary server has low network speeds, limited computing and storage capacity to facilitate client machines, and/or there is a need to work offline.
+
+***
 
 ## 2.5 Thin-Client 
 Thin Client technology is widely regarded as an effective virtual desktop computing model. This is because it is a secure device where programs, applications, memory, and sensitive information are stored securely in a data center instead of the device itself. As a result, Thin Clients are viable alternatives to regular PCs for businesses that demand flexibility, energy efficiency, improved data security, and longer IT infrastructure lifespan. The advantages of a Thin Client are
@@ -35,11 +48,15 @@ Thin Client technology is widely regarded as an effective virtual desktop comput
 Thin clients can work within a shared terminal service, desktop virtualization or within a browser-based approach. In a shared terminal service, all clients share a server-based operating system and applications. With desktop virtualization, each desktop is a virtual machine that is partitioned form a central server. This way of creating thin clients will have the central server partition resources to the appropriate clients. Even though the operating system and applications are not shared resources in this instance, they are still stored in the central server.The browser-based approach is different from a normal thin client system in that the client will have function execute from within a web browser, instead of on a central server. Data processing is done on the thin client. This form focuses on retrieving software and data that is held on a network. 
 
 
+***
+
 ## 2.6 Zero-Client
     Zero client, also known as ultrathin client, is a server-based computing model in which the end user's computing device has no local storage. A zero client can be contrasted with a thin client, which retains the operating system and each device's specific configuration settings in flash memory. 
    A typical zero client product is a small box that serves to connect a keyboard, mouse, monitor and Ethernet connection to a remote server. The server, which hosts the client's operating system (OS) and software applications, can be accessed wirelessly or with cable. Zero clients are often used in a virtual desktop infrastructure (VDI) environment. This makes them ideal for remote work situations or distributed work environments.
 
    Zero clients don't use an operating system and instead use firmware to connect to a remote device. No data is stored on zero clients, because there is no local storage. Therefore all applications are provisioned and managed on a server in a remote data center, and served to the zero client device using its protocol.
+
+***
 
 
 ## 2.7 Mobile Developement
