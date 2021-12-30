@@ -31,7 +31,6 @@ Thin Client technology is widely regarded as an effective virtual desktop comput
 * Cost savings
 * Remote Work Solution
 
-***
 
 Thin clients can work within a shared terminal service, desktop virtualization or within a browser-based approach. In a shared terminal service, all clients share a server-based operating system and applications. With desktop virtualization, each desktop is a virtual machine that is partitioned form a central server. This way of creating thin clients will have the central server partition resources to the appropriate clients. Even though the operating system and applications are not shared resources in this instance, they are still stored in the central server.The browser-based approach is different from a normal thin client system in that the client will have function execute from within a web browser, instead of on a central server. Data processing is done on the thin client. This form focuses on retrieving software and data that is held on a network. 
 
