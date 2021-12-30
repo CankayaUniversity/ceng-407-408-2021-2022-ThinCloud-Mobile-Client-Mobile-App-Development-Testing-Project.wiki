@@ -20,5 +20,5 @@ This Project centralizes the computer systems (Desktop, Mobile, Laptop) that may
 For this project there are many needed interfaces which all belonging designs are included in this document. The system aims to provide the visitor with the option to register and provide basic information about the project about the login interface. The interface will change depending on whether the user is registered or not.
 There will also be an interface related to pricing and sessions options. Apart from these, there will also be an interface where we can see the hardware features of the computer we are currently using and increase or decrease these features.
 
-##1.5 Motivation 
+## 1.5 Motivation 
 
