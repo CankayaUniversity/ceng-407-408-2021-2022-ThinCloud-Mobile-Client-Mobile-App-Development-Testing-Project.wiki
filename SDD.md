@@ -21,9 +21,11 @@ For this project there are many needed interfaces which all belonging designs ar
 There will also be an interface related to pricing and sessions options. Apart from these, there will also be an interface where we can see the hardware features of the computer we are currently using and increase or decrease these features.
 
 ## 1.5 Motivation 
-
-
-
+We are a group of senior students working in the field of mobile applications in the computer engineering department. As a group, a mobile application works with 'Thin Client' and 'Client Zero' cloud systems. 
+This project is both the only platform and project of our country in this field, as well as the only project in the field of virtualization infrastructures (Hypervisors). Our aim is to develop this project.
+ThinCloud Informatics Project, centralization of computer systems (Desktop, Mobile, Laptop, etc.) that may exist in an organization in a single cloud-based center; It aims to enable organizations to access all information architecture and manage all their transactions over a remote data center with only a network client card (ThinCloud) without purchasing a computer and server system.
+In this project, we aim to develop the mobile application so that it can be easily accessed by more audiences.
+This document details the Mobile Application Phase of the ThinCloud Cloud Computing Client Project.
 
 # 2. ARCHITECTURE DESIGN
 
