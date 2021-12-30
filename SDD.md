@@ -35,11 +35,11 @@ ThinCloud Cloud Computing Client Project is an internet-based system that provid
 ### 2.1.1 Class Diagram
 
 
-2.2. Architecture Design of Application 
+## 2.2. Architecture Design of Application 
 
-2.2.1. User Management 
+### 2.2.1. User Management 
 
-2.2.1.1 Landing Page
+> 2.2.1.1 Landing Page
 
 FOTO
 
@@ -58,7 +58,7 @@ Assumptions: Member and all admins must be connected to the internet.
 
 ***
 
-2.2.1.2 Main Login Page
+> 2.2.1.2 Main Login Page
 
 FOTO 
 
@@ -78,7 +78,7 @@ Assumptions:  Member and all admins must be connected to the internet.
 ***
 
 
-2.2.1.3 Register Page
+> 2.2.1.3 Register Page
  
 FOTO
 
@@ -101,7 +101,7 @@ Priority: Low
 
 ***
 
-2.2.1.4  Login Page
+> 2.2.1.4  Login Page
 
 FOTO
 
