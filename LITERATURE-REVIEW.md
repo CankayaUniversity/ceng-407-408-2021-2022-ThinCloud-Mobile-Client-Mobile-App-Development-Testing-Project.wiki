@@ -19,18 +19,18 @@ It is used by large organizations such as companies, universities. Using this te
  Mobile cloud computing uses cloud computing to deliver applications to mobile devices. These mobile apps can be deployed remotely using speed and flexibility and development tools. Mobile cloud applications can be built or revised quickly using cloud services. They can be delivered to many different devices with different operating systems, computing tasks, and data storage. Thus, users can access applications that could not otherwise be supported.
 
 ## 2.4 Thick-Client 
-    A thick client is a type of client device in client-server architecture that has most hardware resources on board to perform computation operations, run applications and perform other functions independently. Although a thick client can perform most operations, it still needs to be connected to the primary server to download programs and data, and to update the operating system.
-   Thick clients are generally implemented in computing environments when the primary server has low network speeds, limited computing and storage capacity to facilitate client machines, and/or there is a need to work offline.
+A thick client is a type of client device in client-server architecture that has most hardware resources on board to perform computation operations, run applications and perform other functions independently. Although a thick client can perform most operations, it still needs to be connected to the primary server to download programs and data, and to update the operating system.
+Thick clients are generally implemented in computing environments when the primary server has low network speeds, limited computing and storage capacity to facilitate client machines, and/or there is a need to work offline.
 
 ## 2.5 Thin-Client 
-    Thin Client technology is widely regarded as an effective virtual desktop computing model. This is because it is a secure device where programs, applications, memory, and sensitive information are stored securely in a data center instead of the device itself. As a result, Thin Clients are viable alternatives to regular PCs for businesses that demand flexibility, energy efficiency, improved data security, and longer IT infrastructure lifespan. The advantages of a Thin Client are
-• Centralized IT
-• Easy manageability
-• Enhanced security
-• Improved productivity
-• Cost savings
-• Remote Work Solution
-     Thin clients can work within a shared terminal service, desktop virtualization or within a browser-based approach. In a shared terminal service, all clients share a server-based operating system and applications. With desktop virtualization, each desktop is a virtual machine that is partitioned form a central server. This way of creating thin clients will have the central server partition resources to the appropriate clients. Even though the operating system and applications are not shared resources in this instance, they are still stored in the central server.The browser-based approach is different from a normal thin client system in that the client will have function execute from within a web browser, instead of on a central server. Data processing is done on the thin client. This form focuses on retrieving software and data that is held on a network. 
+Thin Client technology is widely regarded as an effective virtual desktop computing model. This is because it is a secure device where programs, applications, memory, and sensitive information are stored securely in a data center instead of the device itself. As a result, Thin Clients are viable alternatives to regular PCs for businesses that demand flexibility, energy efficiency, improved data security, and longer IT infrastructure lifespan. The advantages of a Thin Client are
+* Centralized IT
+* Easy manageability
+* Enhanced security
+* Improved productivity
+* Cost savings
+* Remote Work Solution
+Thin clients can work within a shared terminal service, desktop virtualization or within a browser-based approach. In a shared terminal service, all clients share a server-based operating system and applications. With desktop virtualization, each desktop is a virtual machine that is partitioned form a central server. This way of creating thin clients will have the central server partition resources to the appropriate clients. Even though the operating system and applications are not shared resources in this instance, they are still stored in the central server.The browser-based approach is different from a normal thin client system in that the client will have function execute from within a web browser, instead of on a central server. Data processing is done on the thin client. This form focuses on retrieving software and data that is held on a network. 
 
 
 ## 2.6 Zero-Client
