@@ -51,56 +51,84 @@ Cross-platform development is the practice of developing software products or se
 The idea of cross-platform development is that a software application or product should work well in more than one specific digital habitat. This capability is typically pursued in order to sell software for more than one proprietary operating system, such as to accommodate use on both Microsoft and Apple platforms. With the development of mobile devices and other kinds of platforms, as well as the proliferation of open-source technologies like Linux, more kinds of cross-platform development have emerged.
 Some of the fundamental strategies for cross-platform development include compiling different versions of the same program for different operating systems, or in other cases, the use of sub-tree files to apply or fit the product to different operating systems. Another major approach is to make the program abstract at certain levels in order to accommodate different software environments. Software like this can be said to be "platform agnostic" in that it doesn't value or support one platform over another. Developers can also use application programming interfaces (APIs) to adjust a piece of software to a specific platform.
 
+***
+
+
 ### 2.7.2 Some Elements Used in Mobile Application Development
 
 		2.7.2.1 Figma
 Figma is a cloud-based design and prototyping tool for digital projects. It is made so that users can work on projects collaboratively and almost anywhere. You can design, prototype and transfer developers with one tool.Figma works on any operating system running a web browser and is the only design tool that works on every platform. So, when using Mac or Windows operating system, there is no problem sharing files or switching to different platforms as it is cloud-based.
+
+***
+
                 2.7.2.2 Flutter
   Flutter is a free and open source mobile UI framework that you can use to develop mobile, web and desktop apps created by Google and released in May 2017. Flutter is a cross platform, you can develop both IOS and Android based applications using the same infrastructure. Flutter consists of two main parts;
 •	SDK (Software Development Kit): It offers many tools to help you develop your applications more easily. The SDK allows you to compile the code you wrote for both IOS and Android.
 •	Framework (Many UIs and libraries): It offers many UI components (buttons, text inputs, etc.) used while developing software. You can customize these components according to your projects. A programming language called Dart is used to develop software with Flutter. The language was created by Google in October 2011, and has continued on its way by improving itself every year.
 
+***
+
                  2.7.2.3 Dart 
   Dart is an open source programming language first developed by Google and later standardized by Ecma. Thanks to the Google-supported Flutter SDK, you can now develop both iOS and Android applications using the Dart language. Apart from mobile applications, you can develop applications for web, server and IoT devices with Dart programming language. The Dart language is class-based, single-inherited, in short, object-oriented, similar to the code sequence of the C programming language. It can be translated into JavaScript or the native language on the system it works on. It supports Interfaces, Abstracts, generic type and optional types.
 
+***
+
                   2.7.2.4 React
   React is a library developed by Facebook in 2011 for creating user interfaces. It was born as a solution to the developers' need to write compelling and long Javascript code every time. It is used to create SPA (Single Page Application).
+
+***
 
 # 3.THE PLATFORMS SIMILAR TO THINCLOUD PROJECT
 ## 3.1 Vagon
    Vagon is a site that provides cloud-based supercomputer service.Vagon is your personal high-performance computer on the cloud. You can use the program you want from any device by using the Vagon. Vagon utilizes the power of cloud computers for your creative tasks. No technical experience is required.
 
+***
+
 
 ## 3.2 Digital Ocean
   DigitalOcean is one of the world's largest cloud server providers, positioning itself as a cloud-based infrastructure provider, meeting many needs such as development, version control and test environments.
+
+***
 
 
 ## 3.3 Amazon Web Services
   Amazon Web Services (AWS) is a subsidiary of Amazon that provides on-demand cloud computing platforms and application programming interfaces. Established in July 2002, it provides cloud computing web services, a variety of core intangible technical infrastructure and distributed computing building blocks and tools to individuals, companies, and governments on a pay-as-you-go basis. The virtual computer version of AWS emulates many of the attributes of a real computer, including hardware central processing units and graphics processing units for rendering.
 
 
+***
+
 ## 3.4 Microsoft Azure
  Azure Services Platform is an application platform in the cloud that enables applications to be hosted and run in Microsoft data centers. It provides a cloud operating system called Windows Azure that serves as a runtime for applications, and provides a set of services that enable the development, management, and hosting of indoor land applications.All Azure Services and applications are built using Windows Azure in addition to running them.
+
+***
 
 
 ## 3.5 Vultr
   Vultr is a specialist cloud hosting provider that stands out for its high performance service and easy scalability. It offers everything from cloud computing and memory block to bare metal and dedicated servers. You can choose from 16 different server locations around the world.Founded in 2014, Vultr has continuously improved itself over the past five years. It currently works with a team of 50 engineers and developers and serves over 100,000 customers from 150 countries with 22 million instances of cloud servers.
+
+***
 
 
 ## 3.6 Oracle Cloud
   Oracle Cloud is a cloud computing service offered by Oracle Corporation providing servers, storage, network, applications and services through a global network of Oracle Corporation managed data centers. The company allows these services to be provisioned on demand over the Internet. Oracle Cloud provides Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Software as a Service (SaaS), and Data as a Service (DaaS). These services are used to build, deploy, integrate, and extend applications in the cloud. This platform supports numerous open standards (SQL, HTML5, REST, etc.), open-source applications (Kubernetes, Spark, Hadoop, Kafka, MySQL, Terraform, etc.), and a variety of programming languages, databases, tools, and frameworks including Oracle-specific, Open Source, and third-party software and systems.
 
 
+***
+
 
 ## 3.7 IBM Cloud
   IBM offers three hardware platforms for cloud computing.These platforms offer built-in support for virtualization. For virtualization IBM offers IBM Websphere application infrastructure that supports programming models and open standards for virtualization.
   The management layer of the IBM cloud framework includes IBM Tivoli middleware.Management tools provide capabilities to regulate images with automated provisioning and de-provisioning, monitor operations and meter usage while tracking costs and allocating billing. The last layer of the framework provides integrated workload tools.Workloads for cloud computing are services or instances of code that can be executed to meet specific business needs. IBM offers tools for cloud based collaboration, development and test, application development, analytics, business-to-business integration, and security.
+
+***
 
 
 ## 3.8 Google Cloud
    Google Cloud is a cloud information platform where Google offers the server infrastructure services used by sites such as Google search engine and Youtube to the end user. Various types of software, from simple websites to complex applications, can be developed over Google Cloud. Google Cloud Platform is part of Google's enterprise solutions suite that works with and offers cloud-based services along with server development tools. Examples include server and computing, cloud storage, data storage, translation APIs, and prediction APIs.
 
 
+
+***
 
 
 # 4. CONCLUSION
