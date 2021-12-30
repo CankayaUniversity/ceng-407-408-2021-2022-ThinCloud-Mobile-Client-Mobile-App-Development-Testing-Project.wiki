@@ -6,7 +6,7 @@ ThinCloud, as the next cloud-connected and integrated system of the existing 'Th
    ThinCloud, sektörde var olan ‘Thin-Client’ ve ‘Zero-Client’ sistemlerin bir sonraki bulut ile bağlı ve bütünleşik sistemi olarak, bu teknoloji içerisinde gelişmiş bir adım ve proje olarak karşımıza çıkmaktadır. Bu amaç ile, hem ülkemizin bu alandaki tek platformu ve projesi, hem de özellikle sanallaştırma altyapıları (Hypervisors) konusunda tek proje olarak, kalite ve performans odaklı yazılımlara sahip olabilmesi elzemdir. ThinCloud Bulut Bilişim İstemcisi Projesi, bir kuruluşta var olabilecek bilgisayar sistemlerini (Desktop, Mobile, Laptop) bulut tabanlı tek bir merkezde merkezileştirerek; kuruluşların bir bilgisayar ve server sistemi satın almadan, sadece bir ağ istemci devre kartı (ThinCloud) ile tüm bilişim mimarisine uzak veri merkezi üzerinden erişebilmesini ve tüm operasyonlarını bu sistem üzerinden yönetebilmesini amaçlar. Bu belgede, ThinCloud Bulut Bilişim İstemcisi Projesi'nin Mobil Uygulama Basamağı’nın detaylarına yer verilmektedir. Bu proje kuruluşların, bilişim harcamasını ve bilişim sistemleri bakım ve yönetim masraflarını minimuma çekmesini sağlayacaktır.
 
 
-* Project Webpage : https://thincloudmapp.mobirisesite.com
+### * Project Webpage : https://thincloudmapp.mobirisesite.com
 
 ## Group Members
 * 201711035	Betül HAYKIR
