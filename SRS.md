@@ -72,3 +72,4 @@ It is planned to use the Waterfall software development model in the development
 ![](https://user-images.githubusercontent.com/93543994/147830572-68fcbfd0-1c77-458a-a4c7-6dc86ad5bf6a.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830574-637b4c7f-ccbc-4be6-a8a3-3101bee4e445.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830575-cfef4faf-6f37-46f9-9858-7ec2443b5eff.JPG)
+![](https://user-images.githubusercontent.com/93543994/147830765-e9922db1-5af4-4d71-be1f-c557288e7d16.JPG)
