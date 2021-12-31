@@ -64,10 +64,7 @@ It is planned to use the Waterfall software development model in the development
 3.1.4. Communications interfaces 
 
 
-
-https://imgur.com/a/CkrJJKg
-
-
+![asdasd](https://imgur.com/a/CkrJJKg)
 
 
 
