@@ -150,15 +150,18 @@ Assumptions: Member and all admins must be connected to the internet.
 ![6](https://user-images.githubusercontent.com/93543994/147831025-1bbe62be-9fd7-478c-88c6-f210556f5d84.jpg)
 
 
-Summary: 
-Actor: 
-Trigger:
+Summary: Users select a computer with the features they need through the application, see the features they choose and pay.
+Actor:  All users
+Trigger: Add New Computer,payment buttons,Continue to payment
 Precondition:
-Basic Sequence:
-Exception: 
-Post Condition: 
-Priority: 
-Assumptions: 
+1. The user sees the properties of the computer to be designed on the My Computer screen.
+2. The user must pay to purchase the system, which is formed according to the features he chooses. 
+Exception: System features
+Post Condition: Realization of payment
+Priority: High
+Assumptions: Member and all admins must be connected to the internet.
+
+
 
 -------------------------------------------------------------------------
 
@@ -166,15 +169,16 @@ Assumptions:
  
 ![7](https://user-images.githubusercontent.com/93543994/147831026-e75185e5-a2cd-48a0-a2c6-bc6c87cf0456.jpg)
 
-Summary: 
-Actor: 
-Trigger:
-Precondition:
-Basic Sequence:
-Exception: 
-Post Condition: 
-Priority: 
-Assumptions: 
+Summary: Users who make the payment check the system features and membership periods through the application.Users can cancel their membership or extend their membership period if they wish.
+Actor:  All users
+Trigger: My Payments,Connect computer,Upgrade
+Precondition: 
+1. The user sees the properties of the computer to be designed on the My Payment screen.
+2. The user can control the membership periods through the system.
+3. The user can cancel their membership or extend the membership period if they wish.
+Post Condition: None
+Priority: High
+Assumptions:  Member and all admins must be connected to the internet.
 
 -------------------------------------------------------------------------
 
