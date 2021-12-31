@@ -228,7 +228,8 @@ FOTO
 
 # 5. REQUIREMENTS MATRIX
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-ThinCloud-Mobile-Client-Mobile-App-Development-Testing-Project/issues/2#issuecomment-1003406162)
+![](https://user-images.githubusercontent.com/93543994/147831338-f74d833d-4d2f-424d-b3dd-fe098f5e9bf0.JPG)
+
 
 # 6. REFERENCES
 https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013
