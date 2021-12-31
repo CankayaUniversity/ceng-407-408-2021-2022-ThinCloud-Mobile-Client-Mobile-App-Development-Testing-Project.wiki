@@ -40,11 +40,13 @@ FOTO
 ## 2.2. Architecture Design of Application 
 
 ### 2.2.1. User Management 
- 
 
-                2.2.1.1 Landing Page
+-------------------------------------------------------------------------
 
-FOTO
+2.2.1.1 Landing Page:
+
+![1](https://user-images.githubusercontent.com/93543994/147831017-f5ee7aca-d2e3-49f3-997b-5e49861f7640.jpg)
+
 
 
 Summary: This is the page that appears on the screen when the application is opened.
@@ -58,10 +60,12 @@ Post Condition: Member and all admins will be redirected to the Create Profile p
 Priority: High
 Assumptions: Member and all admins must be connected to the internet.
 
+-------------------------------------------------------------------------
 
-                2.2.1.2 Main Login Page
+2.2.1.2 Main Page:
 
-FOTO 
+![2](https://user-images.githubusercontent.com/93543994/147831018-38c98da5-d76a-43c5-bb7d-db9e3c1bc703.jpg)
+
 
 Summary: Users and admins can log in to the application.
 Actor: Users & admins
@@ -76,10 +80,11 @@ Post Condition: None.
 Priority: Low
 Assumptions:  Member and all admins must be connected to the internet.
 
+-------------------------------------------------------------------------
 
-                 2.2.1.3 Register Page
+2.2.1.3 Register Page
  
-FOTO
+![3](https://user-images.githubusercontent.com/93543994/147831020-83d65c6b-b2a5-4e35-901c-a32706547b1e.jpg)
 
 Summary: User can login, register, update personal information and exit the system.
 Actor: User and Administrator
@@ -98,10 +103,11 @@ Exception: Database connection failed.
 Post Condition: None
 Priority: Low
 
+-------------------------------------------------------------------------
 
-                2.2.1.4  Login Page
+2.2.1.4  Login Page
 
-FOTO
+![4](https://user-images.githubusercontent.com/93543994/147831022-300b197b-b90b-41f9-bdc1-8666f86def11.jpg)
 
 
 Summary: Members and admins can log in to the application.
@@ -118,10 +124,12 @@ Post Condition: Member and all admins will be redirected to the Create a Profile
 Priority: High
 Assumptions: Member and all admins must be connected to the internet.
 
+-------------------------------------------------------------------------
 
-                2.2.1.5 My Computer Page
+2.2.1.5 My Computer Page
 
-FOTO
+![5](https://user-images.githubusercontent.com/93543994/147831023-87caca9f-1636-4bb9-97a4-5247e6e54114.jpg)
+
 
 Summary: Users select a computer with the features they need through the application and allow them to connect to the computer with the features they choose.(The user can change the properties of the selected computer system)
 Actor:  All users
@@ -135,12 +143,12 @@ Exception: It may not click on Digital Art, Motion&Video, Engineering, Other but
 Priority: High
 Assumptions: Member and all admins must be connected to the internet.
 
+-------------------------------------------------------------------------
 
+2.2.1.6 Add New Computer Page  
 
+![6](https://user-images.githubusercontent.com/93543994/147831025-1bbe62be-9fd7-478c-88c6-f210556f5d84.jpg)
 
-                2.2.1.6 Add New Computer Page  
-
-FOTO
 
 Summary: 
 Actor: 
@@ -152,12 +160,11 @@ Post Condition:
 Priority: 
 Assumptions: 
 
+-------------------------------------------------------------------------
 
-
-
-                2.2.1.7 My Payments Page
+2.2.1.7 My Payments Page
  
-FOTO
+![7](https://user-images.githubusercontent.com/93543994/147831026-e75185e5-a2cd-48a0-a2c6-bc6c87cf0456.jpg)
 
 Summary: 
 Actor: 
@@ -169,12 +176,12 @@ Post Condition:
 Priority: 
 Assumptions: 
 
+-------------------------------------------------------------------------
 
+2.2.1.8 Sidebar 
 
+![8](https://user-images.githubusercontent.com/93543994/147831027-1dc6bb56-0e69-435d-b367-7e2a3b083c6e.jpg)
 
-                2.2.1.7 Sidebar 
-
-FOTO
 
 Summary: It is the side menu where the settings, communication and exit buttons are located.
 Actor: Users & Admins
@@ -189,11 +196,11 @@ Post Condition: None.
 Priority: High
 Assumptions: Member and all admins must be connected to the internet.
 
+-------------------------------------------------------------------------
 
+2.2.1.9 Settings Page
 
-                2.2.1.8 Settings Page
-
-FOTO
+![9](https://user-images.githubusercontent.com/93543994/147831028-3bb3a942-f2a0-4880-b31f-ad0b1dfedaf5.jpg)
 
 Summary: This is the page that offers the opportunity to change the user name, e-mail, password, date of birth and registration information entered for social media accounts.
 Actor: Users&Admins
