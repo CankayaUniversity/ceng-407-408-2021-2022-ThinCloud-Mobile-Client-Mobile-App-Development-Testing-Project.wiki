@@ -34,7 +34,7 @@ ThinCloud Cloud Computing Client Project is an internet-based system that provid
 
 ### 2.1.1 Class Diagram
 
-FOTO
+![](https://user-images.githubusercontent.com/93543994/147831392-10817d7f-1733-48d5-8e0f-2798cdc74238.png)
 
 
 ## 2.2. Architecture Design of Application 
