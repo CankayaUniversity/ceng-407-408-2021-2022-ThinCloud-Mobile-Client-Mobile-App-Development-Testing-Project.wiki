@@ -65,7 +65,7 @@ It is planned to use the Waterfall software development model in the development
 
 
 
-
+![](https://imgur.com/a/CkrJJKg)
 
 
 
