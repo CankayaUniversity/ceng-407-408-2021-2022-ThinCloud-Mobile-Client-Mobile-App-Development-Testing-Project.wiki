@@ -79,3 +79,51 @@ It is planned to use the Waterfall software development model in the development
 ![](https://user-images.githubusercontent.com/93543994/147830572-68fcbfd0-1c77-458a-a4c7-6dc86ad5bf6a.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830574-637b4c7f-ccbc-4be6-a8a3-3101bee4e445.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830575-cfef4faf-6f37-46f9-9858-7ec2443b5eff.JPG)
+
+## 3.3 Quality Features
+
+Our quality features and understanding for the ThinCloud Ecosystem and Software are designed to provide the best service to the user of the system and devices. Quality characteristics are examined under the following headings.
+
+
+
+3.3.1 Reliability
+
+The system is planned to be a reliable ecosystem and quality. With this purpose, it is aimed that the ThinCloud system should be reliable in terms of use, security, system software and compatibility.
+
+System crash frequency and severity, mean time between two crashes (“MTTF: mean time to failure”), mean time to repair (“MTTR: mean time to repair”), error or defect rate (“bugs or defect rate”) ”), maximum error or defect rate (“maximum bugs or defect rate”) are defined.
+3.3.2 Availability
+
+In order to improve the usability features of the ThinCloud system, studies were carried out together with effective compatibility and usability methods.
+The percentage of software available for use (“% of time available=MTTF/(MTTF+MTTR)”) was calculated and the usage percentage was increased to 89% by subtracting it in this way.
+3.3.3 Security
+
+ThinCloud system, software and ecosystem perform transactions by performing data and packet encryption with high-bit encryption algorithms. It is aimed to securely communicate outgoing and incoming data by using VPN and packet encryption systems, especially in the stages of exiting and entering the unsecured networks. The use of certain encryption and cryptographic techniques is expressed by keeping purpose-specific records (“logs”) or historical data, assigning certain functions to different modules/users, restricting communication between parts of the program, and checking data integrity for critical variables. Apart from these, the datacenter systems, where the entire ThinCloud ecosystem is hosted, and especially the ThinCloud virtual machines are hosted, the network is secured from the very beginning with the Unified-Thread-Management (UTM) devices that act as a high-performance firewall with Zero-Day protection feature. Thus, the data of the ThinCloud ecosystem users, the packets and data they send and receive to the network, each information retrieved from the network, the common file areas and storage unit systems in the data center, as well as all kinds of virtualized systems, switchers and virtual machines created, are operated with high encryption and security.
+
+3.3.4 Maintainability (“Maintainability”)
+
+In order to ensure efficient and fast maintenance of software and hardware in the ThinCloud ecosystem, they must meet the following requirements;
+
+• They must be remotely accessible at subnet layers and non-sub-user interface systems.
+• It should be able to allocate its own bandwidth, memory and processing power in the areas of update, maintenance, development and data collection.
+• They must have a main mechanism by which maintenance processes can be managed and reported.
+• In order to measure the quality of maintenance processes, they should be detailed and opinions should be taken in interaction with the user.
+
+
+3.3.5 Portability
+
+Although the ThinCloud ecosystem and software are successful in migration and portability, especially virtualization systems are low in portability due to the many associated technologies they contain.
+
+3.3.6 Usability
+
+Easy use, efficient functions and performance of ThinCloud software and hardware are the most important usage scenarios. For this reason, the usage scenarios, user interfaces and systems should be planned and operated in order to maximize the “Usability” of the users. These can be generalized as follows;
+
+• ThinCloud Network Client Device with Easy to Use and Setup
+• ThinCloud Hypervisor with Easy-to-Use and Setup Features
+• ThinCloud Softwares with Easy Manageability Features
+• Easily Configurable, Expandable and Customizable Virtual Machines
+
+
+4. Priority and Criticality of Requirements
+
+Regarding the ThinCloud Ecosystem, hardware and software, since each system and software are interrelated and in active network communication, it is important that requirements, planning and productions are made or fictionalized simultaneously, and that these productions and developments are carried out by taking into account the requirements of other software and hardware. is doing.
+
