@@ -1,1 +1,0 @@
-![sd](https://tr.imgbb.com/)
