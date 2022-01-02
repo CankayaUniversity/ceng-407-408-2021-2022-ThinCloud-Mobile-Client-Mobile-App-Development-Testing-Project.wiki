@@ -58,11 +58,18 @@ It is planned to use the Waterfall software development model in the development
 
 # 3.	Requirements Specification
 ## 3.1	External Interface Requirements 
-### 3.1.1. User interfaces
-### 3.1.2. Hardware interfaces 
-### 3.1.3. Software 
-### 3.1.4. Communications interfaces 
 
+3.1.1. User interfaces
+3.1.2. Hardware interfaces 
+3.1.3. Software 
+3.1.4. Communications interfaces 
+
+## 3.2	Functional Requirements 
+### 3.2.1 Use Case Diagram
+![](https://user-images.githubusercontent.com/93543994/147830765-e9922db1-5af4-4d71-be1f-c557288e7d16.JPG) 
+
+
+### 3.2.2 Use Cases
 ![](https://user-images.githubusercontent.com/93543994/147830565-2be6a8cd-ad74-4390-86cc-77f921541b0f.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830567-cb2e4668-004f-4895-a205-7328d5b44311.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830568-594108f7-ee96-4a9a-8092-d980c4a1c047.JPG)
@@ -72,4 +79,3 @@ It is planned to use the Waterfall software development model in the development
 ![](https://user-images.githubusercontent.com/93543994/147830572-68fcbfd0-1c77-458a-a4c7-6dc86ad5bf6a.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830574-637b4c7f-ccbc-4be6-a8a3-3101bee4e445.JPG)
 ![](https://user-images.githubusercontent.com/93543994/147830575-cfef4faf-6f37-46f9-9858-7ec2443b5eff.JPG)
-![](https://user-images.githubusercontent.com/93543994/147830765-e9922db1-5af4-4d71-be1f-c557288e7d16.JPG)
